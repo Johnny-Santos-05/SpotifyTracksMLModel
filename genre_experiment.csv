@@ -1,0 +1,7 @@
+model,features,f1,roc_auc,pr_auc
+Logistic Regression,audio only,0.4184,0.6273,0.3463
+Logistic Regression,audio + genre,0.5906,0.8213,0.5873
+Random Forest,audio only,0.407,0.7274,0.4565
+Random Forest,audio + genre,0.6418,0.8629,0.6828
+Hist Gradient Boosting,audio only,0.4746,0.6991,0.4231
+Hist Gradient Boosting,audio + genre,0.6078,0.8484,0.6545

@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc,pr_auc,f1_std,auc_std
+Dummy (majority),0.7491,0.0,0.0,0.0,0.5,0.2509,0.0,0.0
+Logistic Regression,0.5769,0.322,0.6202,0.4239,0.6276,0.3487,0.0054,0.0065
+Random Forest,0.7472,0.4943,0.3224,0.3902,0.7178,0.4507,0.0079,0.0039
+Hist Gradient Boosting,0.6199,0.3613,0.6702,0.4695,0.6925,0.4178,0.0035,0.0052
